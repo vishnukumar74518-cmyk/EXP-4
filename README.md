@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | VISHNU KUMAR V | **Reg. No.:** | 26017231 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 28-11-2026 | **Batch / Section:** | 26ODJ153 |
 
 ---
 
